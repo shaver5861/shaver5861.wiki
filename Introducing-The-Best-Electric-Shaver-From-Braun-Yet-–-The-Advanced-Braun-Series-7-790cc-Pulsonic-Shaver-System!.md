@@ -16,7 +16,7 @@ There has been years of research done on what men are looking for in electric sh
 
 Fully Flexible And Pivoting Head Ensures The Best Electric Shaver Experience
  
-As stated already, one of mens biggest issues with shaving in general is getting those tough flay lying or awkwardly positioned hairs in difficult locations such as the neck. Making sure that you have the best electric shaver possible involved ensuring that you don’t have to struggle in order to tackle these hairs. What good is the patented activelift and pulsonic vibration technology if the blade can’t contour to the various shapes and surfaces of your skin?
+As stated already, one of mens biggest issues with [Shaving](https://en.wikipedia.org/wiki/Shaving) in general is getting those tough flay lying or awkwardly positioned hairs in difficult locations such as the neck. Making sure that you have the best electric shaver possible involved ensuring that you don’t have to struggle in order to tackle these hairs. What good is the patented activelift and pulsonic vibration technology if the blade can’t contour to the various shapes and surfaces of your skin?
 The Braun Series 7 790cc Electric Shavers head is as flexible as it gets, and pivots to respond to any surface changes in your beard or face. As soon as you begin to glide over differently shaped surfaces, the flexible pivoting head will adjust to fit the curves and contours of the face without you having to do anything other than drag the device across!
 
 Multiple Personalization Modes Allow Adjusting The Electric Shaver To Your Perfect Level Of Intensity
